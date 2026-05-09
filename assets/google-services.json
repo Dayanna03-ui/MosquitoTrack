@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "548238326292",
+    "project_id": "dayanna-mosqitos",
+    "storage_bucket": "dayanna-mosqitos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:548238326292:android:963fc107fbb4305954c501",
+        "android_client_info": {
+          "package_name": "com.dayanna.mosquitotrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDS9SRikAjHsuRYSKdOfwIKfsOHJkjHgG4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
